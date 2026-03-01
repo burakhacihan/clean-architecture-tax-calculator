@@ -1,0 +1,14 @@
+# .dockerignore
+**/.git
+**/.vs
+**/.vscode
+**/.idea
+**/bin
+**/obj
+**/TestResults
+**/*.user
+**/*.suo
+.dockerignore
+Dockerfile
+docker-compose*.yml
+README.md
